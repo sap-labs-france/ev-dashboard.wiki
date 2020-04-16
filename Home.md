@@ -9,7 +9,7 @@ Welcome to the ev-dashboard wiki!
   3. Checkout master-qa branche: type `git checkout master-qa` (Visual Studio can probably also do it via a GUI)
   4. Type `git reset --hard origin/master-qa` to reset your local history index and tree in master-qa with GitHub remote
   5. Repeat 3 and 4 if you want to sync other branch with GitHub master-qa 
-  7. Type `git push -f` to force branch push on GitHub.   
+  7. Type `git push -f` to force your branch push on GitHub   
 
 ## Dealing with your local changes
 
