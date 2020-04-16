@@ -11,4 +11,4 @@ Welcome to the ev-dashboard wiki!
 
 ## Dealing with your local changes
 
-In the copied local repositories, you will find all the
+In the copied local repositories, you will find all the local changes you've made in each of your branches.
