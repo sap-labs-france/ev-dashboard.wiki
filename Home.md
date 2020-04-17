@@ -21,7 +21,8 @@ In the previously opened terminal in the targeted local repository:
   4. `git diff origin/master-qa` to visualise your changes
   5. If you're ok with the changes: `git diff origin/master-qa > <topic-branch>.patch`
   6. `git checkout <topic-branch-new-name>`
-  7. `git apply <topic-branch>.patch`  
+  7. `git apply <topic-branch>.patch`
+  8. `rm <topic-branch>.patch`  
 
 Then you can work as usual on \<topic-branch-new-name\> and delete your old \<topic-branch\>.
 
