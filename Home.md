@@ -23,4 +23,5 @@ In the previously opened terminal in the target local repository:
   6. `git checkout <topic-branch-new-name>`
   7. `git apply <topic-branch>.patch`  
 
+Then you can work as usual on <topic-branch-new-name>. 
 
