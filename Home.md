@@ -19,7 +19,7 @@ In the previously opened terminal in the targeted local repository:
   2. `git branch -b <topic-branch-new-name>`
   3. `git checkout <topic-branch>`
   4. `git diff origin/master-qa` to visualise your changes
-  5. If you're ok with the changes: `git diff origin/master-qa > <topic-branch>.patch`
+  5. If you're ok with the changes: `git diff origin/master-qa > <topic-branch>.patch` or continue editing until you're ok
   6. `git checkout <topic-branch-new-name>`
   7. `git apply <topic-branch>.patch`
   8. `rm <topic-branch>.patch`  
