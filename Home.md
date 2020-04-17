@@ -23,6 +23,6 @@ In the previously opened terminal in the targeted local repository:
   6. `git checkout <topic-branch-new-name>`
   7. `git apply <topic-branch>.patch`  
 
-Then you can work as usual on \<topic-branch-new-name\>. 
+Then you can work as usual on \<topic-branch-new-name\> and delete your old \<topic-branch\>.
 
 Repeat for each of your branches. 
