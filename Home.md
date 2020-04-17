@@ -13,7 +13,7 @@ Welcome to the ev-dashboard wiki!
 
 In the local repositories, you will find all the local changes you've made in each of your branches. Now you want to report the changes made in your \<topic-branch\> on the history rewritten master-qa. 
 
-In the previously opened terminal in the target local repository: 
+In the previously opened terminal in the targeted local repository: 
 
   1. `git checkout master-qa`
   2. `git branch -b <topic-branch-new-name>`
