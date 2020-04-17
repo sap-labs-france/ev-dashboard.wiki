@@ -11,7 +11,7 @@ Welcome to the ev-dashboard wiki!
 
 ## Dealing with your local changes
 
-In the local repositories, you will find all the local changes you've made in each of your branches. Now you want to report the changes made in your <topic-branch> on the history rewritten master-qa. 
+In the local repositories, you will find all the local changes you've made in each of your branches. Now you want to report the changes made in your \<topic-branch\> on the history rewritten master-qa. 
 
 In the previously opened terminal in the target local repository: 
 
@@ -23,5 +23,5 @@ In the previously opened terminal in the target local repository:
   6. `git checkout <topic-branch-new-name>`
   7. `git apply <topic-branch>.patch`  
 
-Then you can work as usual on <topic-branch-new-name>. 
+Then you can work as usual on \<topic-branch-new-name\>. 
 
