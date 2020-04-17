@@ -25,3 +25,4 @@ In the previously opened terminal in the targeted local repository:
 
 Then you can work as usual on \<topic-branch-new-name\>. 
 
+Repeat for each of your branches. 
