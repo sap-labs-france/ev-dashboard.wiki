@@ -16,13 +16,14 @@ In the local repositories, you will find all the local changes you've made in ea
 In the previously opened terminal in the targeted local repository: 
 
   1. `git checkout master-qa`
-  2. `git branch -b <topic-branch-new-name>`
-  3. `git checkout <topic-branch>`
-  4. `git diff origin/master-qa` to visualise your changes
-  5. If you're ok with the changes: `git diff origin/master-qa > <topic-branch>.patch` or continue editing until you're ok
-  6. `git checkout <topic-branch-new-name>`
-  7. `git apply <topic-branch>.patch`
-  8. `rm <topic-branch>.patch`  
+  2. `git pull origin master-qa-old` and fix eventual conflicts
+  4. `git branch -b <topic-branch-new-name>`
+  5. `git checkout <topic-branch>`
+  6. `git diff origin/master-qa` to visualise your changes
+  7. If you're ok with the changes: `git diff origin/master-qa > <topic-branch>.patch` or continue editing until you're ok
+  8. `git checkout <topic-branch-new-name>`
+  9. `git apply <topic-branch>.patch`
+  10. `rm <topic-branch>.patch`  
 
 Then you can work as usual on \<topic-branch-new-name\> and delete your old \<topic-branch\>.
 
