@@ -1,6 +1,6 @@
 Welcome to the ev-dashboard wiki!
 
-# Git history reset
+# Git history reset handling
 
 ## Syncing with GitHub
 
