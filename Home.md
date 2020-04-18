@@ -23,8 +23,8 @@ In the previously opened terminal in the targeted local repository:
   6. If you're ok with the changes: `git diff -M origin/master-qa > <topic-branch>.patch` or continue editing until you're ok
   7. `git checkout <topic-branch-new-name>`
   8. `git apply --ignore-space-change --ignore-whitespace <topic-branch>.patch`  
-      If the patch doesn't apply, try on Windows:
-	    - `Get-Content .\<topic-branch>.patch | Set-Content -Encoding utf8 <topic-branch>-fixed.patch`
+      If the patch doesn't apply, try:
+	    - on Windows: `Get-Content .\<topic-branch>.patch | Set-Content -Encoding utf8 <topic-branch>-fixed.patch`
         - `git apply --ignore-space-change --ignore-whitespace <topic-branch>-fixed.patch`
   
       If it still doesn't apply, try: 
