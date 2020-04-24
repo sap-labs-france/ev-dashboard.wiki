@@ -48,3 +48,7 @@ Repeat for each of your branches.
 ### After cloning
 
 `git submodule --init --recursive`
+
+## Updating
+
+`npm run git:supdate`
