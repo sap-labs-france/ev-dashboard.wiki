@@ -60,3 +60,5 @@ Repeat for each of your branches.
 ## Diffing including submodules
 
 `npm run git:sdiff`
+
+## Worklfow 
