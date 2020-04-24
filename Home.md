@@ -52,3 +52,11 @@ Repeat for each of your branches.
 ## Updating
 
 `npm run git:supdate`
+
+## Pushing including submodules
+
+`npm run git:spush`
+
+## Diffing including submodules
+
+`npm run git:sdiff`
