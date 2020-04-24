@@ -36,3 +36,15 @@ In the previously opened terminal in the targeted local repository:
 Then you can work as usual on \<topic-branch-new-name\> and delete your old \<topic-branch\>.
 
 Repeat for each of your branches. 
+
+# Working with git submodule
+
+## Initialising 
+
+### While cloning
+
+`git clone --recurse-submodules <repo-uri>`
+
+### After cloning
+
+`git submodule --init --recursive`
