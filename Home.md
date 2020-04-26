@@ -69,7 +69,7 @@ Must be executed after submodule repository URI changes in .gitmodules
 
 ## Worklfow 
 
-Git submodules used in a repository are shown just as a first class repository in Visual Code and are indeed like any other git repository, so you can just treat them like any other repository
+Git submodules used in a repository are shown just as a first class repository in Visual Code and are indeed like any other git repository, so you can just treat them like any other git repository
 
 ### Making changes to submodules
 
