@@ -75,7 +75,7 @@ Git submodules used in a repository are shown just as a first class repository i
 + do two PRs: one on the main repository and one on the submodule repository
 + ensure the main repository reference the commit id pointing to your latest changes in the submodule repository
 
-ev-server git submodules paths:  
+Git submodules paths in ev-server:  
 
 * `src/assets/configs-aws`
 * `src/integration/pricing/convergent-charging`
