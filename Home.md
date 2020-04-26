@@ -71,7 +71,7 @@ Must be executed after submodule repository URI changes in .gitmodules
 
 Git submodules used in a repository are shown just as a first class repository in Visual Code. You can just treat them like any other repository
 
-### Making changes to a submodule
+### Making changes to submodules
 
 You'll have to keep in mind if you make changes to one submodule repository, you'll have to:
 
