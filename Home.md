@@ -68,3 +68,23 @@ Must be executed after submodule repository URI changes in .gitmodules
 `npm run git:sdiff`
 
 ## Worklfow 
+
+Git submodules used in a repository are shown just as a first class repository in Visual Code. You can just treat them like any other repository but you'll have to keep in mind if you make changes to one submodule repository, you'll have to:
+
++ use a consistent naming for the branches in the main and the submodule repository
++ do two PRs: one on the main repository and one on the submodule repository
++ ensure the main repository reference the commit id pointing to your latest changes in the submodule repository
+
+ev-server git submodules paths:  
+
+* `src/assets/configs-aws`
+* `src/integration/pricing/convergent-charging`
+* `src/integration/refund/concur`
+* `src/integration/smart-charging/sap-smart-charging`
+* `src/assets/charging-station-templates`
+
+
+Example: 
+
+
+ 
