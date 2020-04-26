@@ -49,6 +49,12 @@ Repeat for each of your branches.
 
 `git submodule --init --recursive`
 
+## Syncing submodules URIs 
+
+Must be executed after repositories URIs in .gitmodules 
+
+`git submodule sync`
+
 ## Updating
 
 `npm run git:supdate`
