@@ -72,8 +72,9 @@ Must be executed after submodule repository URI changes in .gitmodules
 Git submodules used in a repository are shown just as a first class repository in Visual Code. You can just treat them like any other repository but you'll have to keep in mind if you make changes to one submodule repository, you'll have to:
 
 + use a consistent naming for the branches in the main and the submodule repository
-+ do two PRs: one on the main repository and one on the submodule repository
++ commit first yours changes in the submodule repository
 + ensure the main repository reference the commit id pointing to your latest changes in the submodule repository
++ do two PRs: one on the main repository and one on the submodule repository
 
 Git submodules paths in ev-server:  
 
@@ -83,8 +84,13 @@ Git submodules paths in ev-server:
 * `src/integration/smart-charging/sap-smart-charging`
 * `src/assets/charging-station-templates`
 
+So, carefully handled the changes you might do in that paths 
 
-Example: 
-
-
- 
+Example: You have to make change on the SAP Smart Charging git submodule in ev-server: 
++ create a branch from the up to date master-qa branch in the ev-server main repository: <feature-name>
++ create a branch from the up to date master-qa branch in the SAP Smart Charging git submodule repository with the same name: <feature-name>
++ do your changes that impact the both repositories and test them
++ commit your changes in the SAP Smart Charging git submodule repository and push them in the branch
++ commit your changes in the ev-server main repository and push them in the branch
++ do a PR from the branch on the SAP Smart Charging git submodule repository 
++ do a PR from the branch on the ev-server main repository   
