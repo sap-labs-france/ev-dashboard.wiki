@@ -104,3 +104,9 @@ The same goes on each submodules in ev-server impacted by your changes.
 ### Keep submodules up to date
 
 Most of the time, you'll just have to pull the submodules latest changes after a `git pull` on the main repository. You can do it one by one in Visual Code or run `npm run git:supdate`
+
+## Tips and tricks 
+
+### Reseting submodules 
+
+`git submodule foreach 'git reset --hard'`
