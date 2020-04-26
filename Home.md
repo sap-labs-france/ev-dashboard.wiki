@@ -116,3 +116,5 @@ Most of the time, you'll just have to pull the submodules latest changes after a
 The targeted branch must exist.
 
 `git submodule foreach 'git checkout <branch-name>'` 
+
+You get the point: `git submodule foreach '<command>'` allows you to run the same \<command\> in each submodule
