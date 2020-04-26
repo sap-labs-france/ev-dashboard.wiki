@@ -94,3 +94,7 @@ Example: You have to make change on the SAP Smart Charging git submodule in ev-s
 + commit your changes in the ev-server main repository and push them in the branch
 + do a PR from the branch on the SAP Smart Charging git submodule repository 
 + do a PR from the branch on the ev-server main repository   
+
+The same goes on each submodules in ev-server impacted by your changes. 
+
+Most of the time, you'll just have to pull the submodules latest changes after a git pull on the main repository. You can do it one by one in Visual Code or run `npm run git:supdate`
