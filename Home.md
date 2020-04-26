@@ -51,7 +51,7 @@ Repeat for each of your branches.
 
 ## Syncing submodules URIs 
 
-Must be executed after repositories URIs in .gitmodules 
+Must be executed after submodule repository URI changes in .gitmodules 
 
 `git submodule sync`
 
