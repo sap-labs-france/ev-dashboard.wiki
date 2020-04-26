@@ -49,7 +49,7 @@ Repeat for each of your branches.
 
 `git submodule --init --recursive`
 
-## Syncing submodules URIs 
+## Syncing URIs 
 
 Must be executed after submodule repository URI changes in .gitmodules 
 
