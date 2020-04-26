@@ -110,3 +110,9 @@ Most of the time, you'll just have to pull the submodules latest changes after a
 ### Reseting submodules 
 
 `git submodule foreach 'git reset --hard'`
+
+### Checkout the same branch in each submodule
+
+The targeted branch must exist.
+
+`git submodule foreach 'git checkout <branch-name>'` 
