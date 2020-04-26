@@ -87,8 +87,8 @@ Git submodules paths in ev-server:
 So, carefully handled the changes you might do in that paths 
 
 Example: You have to make change on the SAP Smart Charging git submodule in ev-server: 
-+ create a branch from the up to date master-qa branch in the ev-server main repository: <feature-name>
-+ create a branch from the up to date master-qa branch in the SAP Smart Charging git submodule repository with the same name: <feature-name>
++ create a branch from the up to date master-qa branch in the ev-server main repository: \<feature-name\>
++ create a branch from the up to date master-qa branch in the SAP Smart Charging git submodule repository with the same name: \<feature-name\>
 + do your changes that impact the both repositories and test them
 + commit your changes in the SAP Smart Charging git submodule repository and push them in the branch
 + commit your changes in the ev-server main repository and push them in the branch
