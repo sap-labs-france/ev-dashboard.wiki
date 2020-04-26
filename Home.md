@@ -73,7 +73,7 @@ Git submodules used in a repository are shown just as a first class repository i
 
 + use a consistent naming for the branches in the main and the submodule repository
 + commit first yours changes in the submodule repository
-+ ensure the main repository reference the commit id pointing to your latest changes in the submodule repository
++ ensure the main repository reference the commit id pointing to your latest changes in the submodule repository with `git diff` ou `npm run git:sdiff`
 + do two PRs: one on the main repository and one on the submodule repository
 
 Git submodules paths in ev-server:  
