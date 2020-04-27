@@ -41,6 +41,8 @@ Repeat for each of your branches.
 
 ## Initializing 
 
+SSH authentification with a key pair on GitHub is required. 
+
 ### While cloning
 
 `git clone --recurse-submodules <repo-uri>`
@@ -82,11 +84,11 @@ You'll have to keep in mind if you make changes to one submodule repository, you
 
 Git submodules paths in ev-server:  
 
-* `src/assets/configs-aws`
 * `src/integration/pricing/convergent-charging`
 * `src/integration/refund/concur`
 * `src/integration/smart-charging/sap-smart-charging`
 * `src/assets/charging-station-templates`
+* `src/assets/configs-aws`
 
 So, carefully handled the changes you might do in that paths 
 
