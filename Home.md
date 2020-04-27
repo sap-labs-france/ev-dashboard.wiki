@@ -55,7 +55,7 @@ For consistency, just use SSH URIs everywhere for GitHub repositories by checkin
 
 ### After cloning
 
-`git submodule --init --recursive`
+`git submodule --init --recursive --force`
 
 ## Syncing URIs 
 
