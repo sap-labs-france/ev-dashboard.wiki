@@ -56,7 +56,7 @@ For consistency, just use SSH URIs everywhere for GitHub repositories by checkin
 ### After cloning
 
 `git submodule --init --recursive --force`
-ou
+or
 `npm run git:sinit`
 
 ## Syncing URIs 
@@ -95,7 +95,7 @@ You'll have to keep in mind if you make changes to one submodule repository, you
 
 + Use a same naming for the branches in the main and the submodule repository
 + Commit first your changes in the submodule repository
-+ Ensure the main repository reference the commit id pointing to your latest changes in the submodule repository with `git diff` ou `npm run git:sdiff`
++ Ensure the main repository reference the commit id pointing to your latest changes in the submodule repository with `git diff` or `npm run git:sdiff`
 + Do two PRs: one for the main repository and one for the submodule repository
 
 Git submodules paths in ev-server:  
