@@ -42,6 +42,8 @@ Repeat for each of your branches.
 ## Initializing 
 
 SSH authentification with a key pair on GitHub is required: https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh. 
+For Windows user: https://gist.github.com/dmangiarelli/1a0ae107aaa5c478c51e
+Do not forget to put your public SSH key under your GutHub account. 
 
 ### While cloning
 
