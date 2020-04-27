@@ -47,6 +47,8 @@ For Windows user: https://gist.github.com/dmangiarelli/1a0ae107aaa5c478c51e
 
 Do not forget to put your public SSH key under your GitHub account. 
 
+For consistency, just use SSH URIs everywhere for GitHub repositories by checking .git/config
+
 ### While cloning
 
 `git clone --recurse-submodules <repo-uri>`
