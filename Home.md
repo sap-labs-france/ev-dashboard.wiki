@@ -56,6 +56,8 @@ For consistency, just use SSH URIs everywhere for GitHub repositories by checkin
 ### After cloning
 
 `git submodule --init --recursive --force`
+ou
+`npm run git:sinit`
 
 ## Syncing URIs 
 
