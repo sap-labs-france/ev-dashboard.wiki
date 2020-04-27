@@ -87,7 +87,7 @@ Most of the time, you'll just have to pull the submodules latest changes:
 + Perform a `git pull` on the ev-server repository
 + Run the command `npm run git:supdate` 
 
-You can also do the `git pull` for each submodules one by one in Visual Code
+You can also do a `git pull` for each submodules one by one in Visual Code
 
 ### Making changes to submodules
 
