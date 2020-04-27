@@ -39,7 +39,7 @@ Repeat for each of your branches.
 
 # Working with git submodule
 
-## Initialising 
+## Initializing 
 
 ### While cloning
 
@@ -63,7 +63,7 @@ Must be executed after submodule repository URI changes in .gitmodules
 
 `npm run git:spush`
 
-## Diffing including submodules
+## Diff including submodules
 
 `npm run git:sdiff`
 
@@ -75,10 +75,10 @@ Git submodules used in a repository are shown just as a first class repository i
 
 You'll have to keep in mind if you make changes to one submodule repository, you'll have to:
 
-+ use a consistent naming for the branches in the main and the submodule repository
-+ commit first yours changes in the submodule repository
-+ ensure the main repository reference the commit id pointing to your latest changes in the submodule repository with `git diff` ou `npm run git:sdiff`
-+ do two PRs: one on the main repository and one on the submodule repository
++ Use a same naming for the branches in the main and the submodule repository
++ Commit first your changes in the submodule repository
++ Ensure the main repository reference the commit id pointing to your latest changes in the submodule repository with `git diff` ou `npm run git:sdiff`
++ Do two PRs: one for the main repository and one for the submodule repository
 
 Git submodules paths in ev-server:  
 
@@ -90,20 +90,22 @@ Git submodules paths in ev-server:
 
 So, carefully handled the changes you might do in that paths 
 
-Example: You have to make change on the SAP Smart Charging git submodule in ev-server: 
-+ create a branch from the up to date master-qa branch in the ev-server main repository: \<feature-name\>
-+ create a branch from the up to date master-qa branch in the SAP Smart Charging git submodule repository with the same name: \<feature-name\>
-+ do your changes that impact the both repositories and test them
-+ commit your changes in the SAP Smart Charging git submodule repository and push them in the branch
-+ commit your changes in the ev-server main repository and push them in the branch
-+ do a PR from the branch on the SAP Smart Charging git submodule repository 
-+ do a PR from the branch on the ev-server main repository   
+Example: You have to make changes on both ev-sap-smart-charging and in ev-server repos (ev-sap-smart-charging is a sub-module in ev-server located at src/integration/pricing/convergent-charging): 
++ Create a branch from the up to date master-qa branch in ev-server repository: \<feature-name\>
++ Create a branch from the up to date master-qa branch in ev-sap-smart-charging repository with the same name: \<feature-name\>
++ Do your changes that on both repositories and test them
++ Commit your changes in the ev-sap-smart-charging repository first and push them in your remote branch
++ Commit your changes in the ev-server repository and push them in your remote branch
++ Create a PR from the branch on the ev-sap-smart-charging repository 
++ Create a PR from the branch on the ev-server repository   
 
 The same goes on each submodules in ev-server impacted by your changes. 
 
 ### Keep submodules up to date
 
-Most of the time, you'll just have to pull the submodules latest changes after a `git pull` on the main repository. You can do it one by one in Visual Code or run `npm run git:supdate`
+Most of the time, you'll just have to pull the submodules latest changes:
++ Perform a `git pull` on the ev-server repository
++ Run the command `npm run git:supdate` (you can also do it one by one in Visual Code)
 
 ## Tips and tricks 
 
