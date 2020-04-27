@@ -84,10 +84,10 @@ Git submodules used in a repository are shown just as a first class repository i
 ### Keep submodules up to date
 
 Most of the time, you'll just have to pull the submodules latest changes:
-+ Perform a `git pull` on the ev-server repository
++ Perform a `git pull` on the main repository
 + Run the command `npm run git:supdate` 
 
-You can also do a `git pull` for each submodules one by one in Visual Code
+You can also do a `git pull` for each submodules repositories in the main repository one by one in Visual Code
 
 ### Making changes to submodules
 
