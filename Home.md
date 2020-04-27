@@ -108,7 +108,7 @@ Git submodules paths in ev-server:
 
 So, carefully handled the changes you might do in that paths 
 
-Example: You have to make changes on both ev-sap-smart-charging and in ev-server repos (ev-sap-smart-charging is a sub-module in ev-server located at src/integration/pricing/convergent-charging): 
+Example: You have to make changes on both ev-sap-smart-charging (ev-sap-smart-charging is a sub-module in ev-server located at src/integration/pricing/convergent-charging) and in ev-server repositories: 
 + Create a branch from the up to date master-qa branch in ev-server repository: \<feature-name\>
 + Create a branch from the up to date master-qa branch in ev-sap-smart-charging repository with the same name: \<feature-name\>
 + Do your changes that on both repositories and test them
