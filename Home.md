@@ -41,7 +41,7 @@ Repeat for each of your branches.
 
 ## Initializing 
 
-SSH authentification with a key pair on GitHub is required. 
+SSH authentification with a key pair on GitHub is required: https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh. 
 
 ### While cloning
 
