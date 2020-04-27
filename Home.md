@@ -37,9 +37,9 @@ Then you can work as usual on \<topic-branch-new-name\> and delete your old \<to
 
 Repeat for each of your branches. 
 
-# Working with git submodule
+# Working with git submodules
 
-## Initializing 
+## Initialising 
 
 SSH authentification with a key pair on GitHub is required: https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh
  
@@ -81,6 +81,14 @@ Must be executed after submodule repository URI changes in .gitmodules
 
 Git submodules used in a repository are shown just as a first class repository in Visual Code and are indeed like any other git repository, so you can just treat them like any other git repository
 
+### Keep submodules up to date
+
+Most of the time, you'll just have to pull the submodules latest changes:
++ Perform a `git pull` on the ev-server repository
++ Run the command `npm run git:supdate` 
+
+You can also do the `git pull` for each submodules one by one in Visual Code
+
 ### Making changes to submodules
 
 You'll have to keep in mind if you make changes to one submodule repository, you'll have to:
@@ -110,12 +118,6 @@ Example: You have to make changes on both ev-sap-smart-charging and in ev-server
 + Create a PR from the branch on the ev-server repository   
 
 The same goes on each submodules in ev-server impacted by your changes. 
-
-### Keep submodules up to date
-
-Most of the time, you'll just have to pull the submodules latest changes:
-+ Perform a `git pull` on the ev-server repository
-+ Run the command `npm run git:supdate` (you can also do it one by one in Visual Code)
 
 ## Tips and tricks 
 
