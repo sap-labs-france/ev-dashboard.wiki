@@ -77,7 +77,7 @@ Must be executed after submodule repository URI changes in the main repository .
 
 `npm run git:sdiff`
 
-## Worklfow 
+## Worklfow and codeflow
 
 Git submodules used in a repository are shown just as a first class repository in Visual Code and are indeed like any other git repository, so you can just treat them like any other git repository
 
