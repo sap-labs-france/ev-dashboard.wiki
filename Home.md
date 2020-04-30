@@ -39,8 +39,6 @@ Repeat for each of your branches.
 
 # Working with git submodules
 
-## Initialising 
-
 SSH authentification with a key pair on GitHub is required: https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh
  
 For Windows users, follow that setup guide: https://gist.github.com/dmangiarelli/1a0ae107aaa5c478c51e
@@ -48,6 +46,8 @@ For Windows users, follow that setup guide: https://gist.github.com/dmangiarelli
 Do not forget to put your public SSH key under your GitHub account. 
 
 For consistency, just use SSH URIs everywhere for GitHub repositories by checking .git/config
+
+## Initialising 
 
 ### While cloning
 
