@@ -66,7 +66,6 @@ We can see that 10 secs out of 20 secs (startup took 10 secs also) were spent in
  
 <image005.png>
  
- 
 If Clinic Doctor detects an Event Loop issue, you can run Clinic Flame.
  
 Simply replace ‘doctor’ by ‘flame’:
