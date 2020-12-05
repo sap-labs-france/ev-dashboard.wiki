@@ -56,7 +56,7 @@ According the recommendations based on machine learning, you can drill down into
 Clinic Bubbleprof: when having high Active Handle issues (IO)
 Clinic Flame: when having high Event Loop issues (processing time)
  
-Here we have an IO issue so let’s run Clinic Bubblepro.
+Here we have an IO issue so let’s run Clinic Bubbleprof.
  
 Simply replace ‘doctor’ by ‘bubbleprof’:
  
