@@ -50,6 +50,6 @@ Find below the golden rules that you have to go through for each PR:
   34. Check Tenant's component to enable/disable features in the front-end and the backend
   35. Maintain your absence in the shared calendar when you plan to be OoO (Charge-Angels holidays)
   36. Test the front-end with the debug console opened and check and fix any logged errors
-  37. When you have finished your implementation run throught the golden rules before creating a PR
+  37. When you have finished your implementation run through the golden rules before creating a PR
 
 
