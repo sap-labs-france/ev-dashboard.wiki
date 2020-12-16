@@ -51,6 +51,7 @@ Find below the golden rules that you have to go through for each PR:
   35. Maintain your absence in the shared calendar when you plan to be OoO (Charge-Angels holidays)
   36. Test the front-end with the debug console opened and check and fix any logged errors
   37. Check if the front-end adapts correctly to the giant iPad resolution (1063 x 1546) that we have at SAP Mougins entrance
+38. Do not write anything on the disk
   666. When you have finished your implementation run through the golden rules before creating a PR
 
 
