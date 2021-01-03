@@ -53,6 +53,7 @@ Find below the golden rules that you have to go through for each PR:
   37. Check if the front-end adapts correctly to the giant iPad resolution (1063 x 1546) that we have at SAP Mougins entrance
   38. Do not write anything on the disk
   39. Do not use methods in Angular HTML template expect for event handling
+  40. Avoid mixing several statements in one line (break it down into several to ensure readability)
   666. When you have finished your implementation run through the golden rules before creating a PR
 
 
