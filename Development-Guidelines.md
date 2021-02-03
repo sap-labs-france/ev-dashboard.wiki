@@ -14,7 +14,7 @@ Development environment is setup correctly.
 
 Find below the golden rules that you have to go through for each PR:
  
-  1. Do not stack several big PR in parallel on the same topic (eg. Car, Smart Charging...)
+  1. Do not stack several PRs in parallel on the same topic or depending on each others
   2. Schedule a short technical meeting with me before you start a task
   3. Check the logs in production after each deployment and report to me before opening an issue
   4. Translate texts and maintain all i18n files + provide english translation for unknown languages (check same number of lines in all files too)
@@ -54,6 +54,7 @@ Find below the golden rules that you have to go through for each PR:
   38. Do not write anything on the disk
   39. Do not use methods in Angular HTML template expect for event handling
   40. Avoid mixing several statements in one line (break it down into several to ensure readability)
+  41. Keep your PR as small as possible. Split into several ones if necessary.
   666. When you have finished your implementation run through the golden rules before creating a PR
 
 
