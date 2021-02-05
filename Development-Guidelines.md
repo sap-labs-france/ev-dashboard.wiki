@@ -55,6 +55,7 @@ Find below the golden rules that you have to go through for each PR:
   39. Do not use methods in Angular HTML template expect for event handling
   40. Avoid mixing several statements in one line (break it down into several to ensure readability)
   41. Keep your PR as small as possible. Split into several ones if necessary.
+  42. When new open source is added to the package.json, check the license which should not be restrictive (MIT...)
   666. When you have finished your implementation run through the golden rules before creating a PR
 
 
