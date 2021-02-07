@@ -44,7 +44,8 @@ Find below the golden rules that you have to go through for each PR:
   40. Avoid mixing several statements in one line (break it down into several to ensure readability)
   41. Keep your PR as small as possible. Split into several ones if necessary.
   42. When new open source is added to the package.json, check the license which should not be restrictive (MIT...)
-  43. Always attach your PR to an issue in GitHub.
+  43. Always link your pull request to its corresponding issue in GitHub
+  44. Conversation opened in GitHub during a code review can be only closed by the person who created it
   666. When you have finished your implementation run through the golden rules before creating a PR
 
 
