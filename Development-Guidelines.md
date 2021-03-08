@@ -47,6 +47,8 @@ Find below the golden rules that you have to go through for each PR:
   43. Always link your pull request to its corresponding issue in GitHub
   44. Conversation opened in GitHub during a code review can be only closed by the person who created it
   45. Avoid doing lookups (join) in storage classes before sort/limit is processed (performances), only filters are allowed
+  46. Use decimal.js lib to manipulate floats that will be persisted: Utils.createDecimal(meterValueWh).minus(lastConsumption.value).toNumber()
+  47. Keep in sync the types from ev-server to ev-dashboard and ev-mobile
   666. When you have finished your implementation run through the golden rules before creating a PR
 
 
