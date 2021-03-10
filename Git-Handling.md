@@ -103,6 +103,7 @@ Git submodules paths in ev-server:
 * `src/integration/smart-charging/sap-smart-charging`
 * `src/assets/charging-station-templates`
 * `src/assets/configs-aws`
+* `src/assets/configs-scp`
 
 So, carefully handled the changes you might do in that paths 
 
