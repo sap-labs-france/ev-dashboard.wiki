@@ -43,7 +43,7 @@ For Windows users, follow that setup guide: https://gist.github.com/dmangiarelli
 
 Do not forget to put your public SSH key under your GitHub account. 
 
-For consistency, just use SSH URIs everywhere for GitHub repositories by checking .git/config
+For consistency, just use SSH URIs everywhere for GitHub repositories by checking `.git/config`
 
 ## Initialising 
 
