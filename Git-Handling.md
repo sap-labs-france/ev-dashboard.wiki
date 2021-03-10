@@ -59,7 +59,7 @@ or
 
 ## Syncing URIs 
 
-Must be executed after submodule repository URI changes in the main repository .gitmodules file
+Must be executed after submodule repository URI changes in the main repository `.gitmodules` file
 
 `git submodule sync`
 
