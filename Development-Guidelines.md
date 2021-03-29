@@ -49,6 +49,8 @@ Find below the golden rules that you have to go through for each PR:
   45. Avoid doing lookups (join) in storage classes before sort/limit is processed (performances), only filters are allowed
   46. Use decimal.js lib to manipulate floats that will be persisted: Utils.createDecimal(meterValueWh).minus(lastConsumption.value).toNumber()
   47. Keep in sync the types from ev-server to ev-dashboard and ev-mobile
+  48. Use the new RESTful endpoint for new backend API
+  49. Whenever the REST endpoint is changed, update the e-mobility-oas.json file (used by Swagger)
   666. When you have finished your implementation run through the golden rules before creating a PR
 
 
