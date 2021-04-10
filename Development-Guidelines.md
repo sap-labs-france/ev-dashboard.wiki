@@ -51,6 +51,7 @@ Find below the golden rules that you have to go through for each PR:
   47. Keep in sync the types from ev-server to ev-dashboard and ev-mobile
   48. Use the new RESTful endpoint for new backend API
   49. Whenever the REST endpoint is changed, update the e-mobility-oas.json file (used by Swagger)
+  50. Do not check error messages returned with the REST endpoint but only HTTP code
   666. When you have finished your implementation run through the golden rules before creating a PR
 
 
