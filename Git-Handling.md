@@ -1,12 +1,12 @@
 # Working with git submodules
 
-SSH authentification with a key pair on GitHub is required: https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh
+SSH authentification with a key pair on GitHub is recommended: https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh
  
 For Windows users, follow that setup guide: https://gist.github.com/dmangiarelli/1a0ae107aaa5c478c51e
 
 Do not forget to put your public SSH key under your GitHub account. 
 
-For consistency, just use SSH URIs everywhere for GitHub repositories by checking `.git/config`
+For consistency, ensure you use SSH URIs everywhere for GitHub repositories by checking `.git/config`
 
 ## Initialising 
 
