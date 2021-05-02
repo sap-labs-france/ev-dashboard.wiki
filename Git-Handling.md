@@ -4,7 +4,7 @@ SSH authentification with a key pair on GitHub is recommended: https://help.gith
 
 Do not forget to put your public SSH key under your GitHub account. 
 
-For consistency, ensure you use SSH URIs everywhere for GitHub repositories by checking `.git/config`
+For consistency, ensure you use SSH URIs everywhere for GitHub repositories by checking their `.git/config` configuration file. 
 
 ## Initialising 
 
