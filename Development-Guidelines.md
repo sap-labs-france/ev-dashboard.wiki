@@ -54,6 +54,7 @@ Find below the golden rules that you have to go through for each PR:
   50. Do not check error messages returned with the REST endpoint but only HTTP code
   51. For any new REST endpoint, use the new routing framework (cf. GlobalRouter) and validate your HTTP requests with JSon schemas
   52. If you need to update partial data of an object in MongoDB, create a new saveXXX() method to update that data
+  53. Do not expose sensitive data in GitHub issues (user name, email...) - Blur your screenshot
   666. When you have finished your implementation run through the golden rules before creating a PR
 
 
