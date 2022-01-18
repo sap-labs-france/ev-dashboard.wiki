@@ -61,6 +61,7 @@ Find below the golden rules that you have to go through for each PR:
   57. Understand the merge of the Git conflicts of your PR after a sync with master-qa and do not merge blindly
   58. Check your GitHub and Asana tasks once a week and update/close them
   59. Check the performances of your latest development with perf logs in the console or with Clinic Doctor, BubbleProf and Flame (cf. Wiki)
+  60. Unit Tests should always be reentrant: should be run several times with the same outcome without recreating the context
   666. Learn by heart the FABIANO's Golden rules
 
 
