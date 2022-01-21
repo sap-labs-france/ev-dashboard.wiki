@@ -63,6 +63,7 @@ Find below the golden rules that you have to go through for each PR:
   59. Check the performances of your latest development with perf logs in the console or with Clinic Doctor, BubbleProf and Flame (cf. Wiki)
   60. Unit Tests should always be reentrant: should be run several times with the same outcome without recreating the context
   61. Do not apply eslint rules on your PR, this can introduce too many changes. Create a new PR dedicated for this.
+  62. When you add a constraint in the UI, this has also to be enforced in the backend
   666. Learn by heart the FABIANO's Golden rules
 
 
