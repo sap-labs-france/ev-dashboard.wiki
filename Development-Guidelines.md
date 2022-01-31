@@ -66,6 +66,7 @@ Find below the golden rules that you have to go through for each PR:
   62. When you add a constraint in the UI, this has also to be enforced in the backend
   63. Do not stack a potential technical debt when you can solve it in few hours or a day: simply fix it!
   64. Check for circular dependencies in the backend with the command 'npm run build:dev'
+  65. Method signature should always have the mandatory parameters it needs to accomplish its purpose
   666. Learn by heart the FABIANO's Golden rules
 
 
